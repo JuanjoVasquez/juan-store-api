@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Juan Tech Store</title>
+</head>
+<body>
+  <h1>Juan Tech Store</h1>
+  <button onclick="loadProducts()">Show Products</button>
+
+  <table border="1">
+    <thead>
+      <tr>
+        <th>Store ID</th>
+        <th>Store Name</th>
+        <th>Product ID</th>
+        <th>Product Name</th>
+        <th>Price</th>
+      </tr>
+    </thead>
+    <tbody id="productTable"></tbody>
+  </table>
+
+  <script>
+    async function loadProducts() {
+      try {
+        const response = await fetch('/products');
+        const products = await response.json();
+
+        const table = document.getElementById('productTable');
+        table.innerHTML = '';
+
+        products.forEach(product => {
+          const row = `
+            <tr>
+              <td>${product.storeId}</td>
+              <td>${product.storeName}</td>
+              <td>${product.productId}</td>
+              <td>${product.productName}</td>
+              <td>$${product.price}</td>
+            </tr>
+          `;
+          table.innerHTML += row;
+        });
+      } catch (error) {
+        console.log('Error loading products:', error);
+      }
+    }
+  </script>
+</body>
+</html>
