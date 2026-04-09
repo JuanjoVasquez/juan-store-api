@@ -1,8 +1,10 @@
+
+//I set up this schema to keep our product data organized in MongoDB
 const mongoose = require('mongoose');
 
 const productSchema = new mongoose.Schema({
   storeId: {
-    type: String,
+    type: String, 
     required: true
   },
   storeName: {
