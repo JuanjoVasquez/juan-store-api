@@ -1,6 +1,6 @@
 Juan Tech Store API
 
-This is a simple store project created using Node.js, Express, and MongoDB Atlas.
+This is a store project created using Node.js, Express, and MongoDB Atlas.
 The objective of this project is to showcase how to create a REST API with complete CRUD functionality by connecting it to a database and testing it using automation tools.
 
 Features
@@ -35,6 +35,5 @@ Teamwork Integration
 Everyone worked individually on their own API as stated in the assignment.
 We integrated each others deployed APIs.
 My API was tested locally and deployed
-Mayada’s API was integrated into my tests successfully.
-
+I also integrated APIs from my classmates into my project by testing their endpoints directly using automated tests. This allowed me to confirm that their APIs are working correctly and that my application can interact with external services.
 
